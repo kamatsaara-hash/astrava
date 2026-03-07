@@ -3,3 +3,8 @@ uvicorn
 pymongo
 python-dotenv
 pydantic
+google-generativeai
+yfinance
+pandas
+requests
+streamlit
