@@ -1,0 +1,12 @@
+{
+  "user2@example.com": {
+    "email": "user2@example.com",
+    "phone": "1234567890",
+    "password": "string"
+  },
+  "kamatsaara9@gmail.com": {
+    "email": "kamatsaara9@gmail.com",
+    "phone": "1234567890",
+    "password": "123456"
+  }
+}
